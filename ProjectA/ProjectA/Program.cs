@@ -10,6 +10,7 @@ namespace ProjectA
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Hello from Project A!");
         }
     }
 }
